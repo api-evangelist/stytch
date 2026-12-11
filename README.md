@@ -106,7 +106,6 @@ Everything profiled for Stytch is published on APIs.io rather than in this repos
 - [Stytch Organization API](https://apis.io/apis/stytch/stytch-organization-api/) — The Organization API from Stytch — 7 operation(s) for organization.
 - [Stytch Organizations API](https://apis.io/apis/stytch/stytch-organizations-api/) — The Organizations API from Stytch — 14 operation(s) for organizations.
 - [Stytch OTP API](https://apis.io/apis/stytch/stytch-otp-api/) — The OTP API from Stytch — 7 operation(s) for otp.
-- [Stytch Password API](https://apis.io/apis/stytch/stytch-password-api/) — The Password API from Stytch — 8 operation(s) for password.
 - [Stytch Passwords API](https://apis.io/apis/stytch/stytch-passwords-api/) — The Passwords API from Stytch — 4 operation(s) for passwords.
 - [Stytch Project API](https://apis.io/apis/stytch/stytch-project-api/) — The Project API from Stytch — 1 operation(s) for project.
 - [Stytch Public Token API](https://apis.io/apis/stytch/stytch-public-token-api/) — The Public Token API from Stytch — 2 operation(s) for public token.
@@ -114,13 +113,14 @@ Everything profiled for Stytch is published on APIs.io rather than in this repos
 - [Stytch Redirect Url API](https://apis.io/apis/stytch/stytch-redirect-url-api/) — The Redirect Url API from Stytch — 2 operation(s) for redirect url.
 - [Stytch Sdk API](https://apis.io/apis/stytch/stytch-sdk-api/) — The Sdk API from Stytch — 2 operation(s) for sdk.
 - [Stytch Secret API](https://apis.io/apis/stytch/stytch-secret-api/) — The Secret API from Stytch — 2 operation(s) for secret.
-- [Stytch Session API](https://apis.io/apis/stytch/stytch-session-api/) — The Session API from Stytch — 15 operation(s) for session.
 - [Stytch SSO API](https://apis.io/apis/stytch/stytch-sso-api/) — The SSO API from Stytch — 12 operation(s) for sso.
 - [Stytch TOTP API](https://apis.io/apis/stytch/stytch-totp-api/) — The TOTP API from Stytch — 4 operation(s) for totp.
 - [Stytch Trusted Token Profile API](https://apis.io/apis/stytch/stytch-trusted-token-profile-api/) — The Trusted Token Profile API from Stytch — 4 operation(s) for trusted token profile.
 - [Stytch User API](https://apis.io/apis/stytch/stytch-user-api/) — The User API from Stytch — 15 operation(s) for user.
 - [Stytch WebAuthn API](https://apis.io/apis/stytch/stytch-webauthn-api/) — The WebAuthn API from Stytch — 6 operation(s) for webauthn.
 - [Stytch O Auth API](https://apis.io/apis/stytch/stytch-oauth-api/) — The OAuth API from Stytch — 2 operation(s) for oauth.
+- [Stytch Password API](https://apis.io/apis/stytch/stytch-password-api/) — The Password API from Stytch, for password.
+- [Stytch Session API](https://apis.io/apis/stytch/stytch-session-api/) — The Session API from Stytch, for session.
 
 ### Published properties
 
@@ -155,12 +155,6 @@ Multi-step workflows that chain operations into a business task.
 - [Stytch User Create, Search, and Delete](https://apis.io/arazzos/stytch/stytch-user-create-search-delete-workflow/)
 - [Stytch WhatsApp One-Time Passcode Login](https://apis.io/arazzos/stytch/stytch-whatsapp-otp-login-workflow/)
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/stytch/](https://apis.io/graphqls/stytch/stytch-graphql/)
-
 #### MCP servers (1)
 
 Model Context Protocol servers that expose the API to agents.
@@ -173,7 +167,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Stytch Agentic Access](https://apis.io/agentic-access/stytch/stytch-agentic-access/)
 
-#### JSON Schema (716)
+#### JSON Schema (836)
 
 The data models the API reads and writes.
 
@@ -181,28 +175,28 @@ The data models the API reads and writes.
 - [account_manager_project_v1_ValidationPolicy](https://apis.io/schemas/stytch/stytch-account-manager-project-v1-validationpolicy/)
 - [api_attribute_v1_Attributes](https://apis.io/schemas/stytch/stytch-api-attribute-v1-attributes/)
 - [api_attribute_v1_Vertical](https://apis.io/schemas/stytch/stytch-api-attribute-v1-vertical/)
+- [api_b2b_idp_v1_b2b_idp_oauth_AuthorizeRequest](https://apis.io/schemas/stytch/stytch-api-b2b-idp-v1-b2b-idp-oauth-authorize-request/)
+- [api_b2b_idp_v1_b2b_idp_oauth_AuthorizeResponse](https://apis.io/schemas/stytch/stytch-api-b2b-idp-v1-b2b-idp-oauth-authorize-response/)
+- [api_b2b_idp_v1_b2b_idp_oauth_AuthorizeStartRequest](https://apis.io/schemas/stytch/stytch-api-b2b-idp-v1-b2b-idp-oauth-authorize-start-request/)
+- [api_b2b_idp_v1_b2b_idp_oauth_AuthorizeStartResponse](https://apis.io/schemas/stytch/stytch-api-b2b-idp-v1-b2b-idp-oauth-authorize-start-response/)
 - [api_b2b_idp_v1_b2b_idp_oauth_AuthorizeRequest](https://apis.io/schemas/stytch/stytch-api-b2b-idp-v1-b2b-idp-oauth-authorizerequest/)
 - [api_b2b_idp_v1_b2b_idp_oauth_AuthorizeResponse](https://apis.io/schemas/stytch/stytch-api-b2b-idp-v1-b2b-idp-oauth-authorizeresponse/)
 - [api_b2b_idp_v1_b2b_idp_oauth_AuthorizeStartRequest](https://apis.io/schemas/stytch/stytch-api-b2b-idp-v1-b2b-idp-oauth-authorizestartrequest/)
 - [api_b2b_idp_v1_b2b_idp_oauth_AuthorizeStartResponse](https://apis.io/schemas/stytch/stytch-api-b2b-idp-v1-b2b-idp-oauth-authorizestartresponse/)
 - [api_b2b_idp_v1_ScopeResult](https://apis.io/schemas/stytch/stytch-api-b2b-idp-v1-scoperesult/)
+- [api_b2b_impersonation_v1_AuthenticateRequest](https://apis.io/schemas/stytch/stytch-api-b2b-impersonation-v1-authenticate-request/)
+- [api_b2b_impersonation_v1_AuthenticateResponse](https://apis.io/schemas/stytch/stytch-api-b2b-impersonation-v1-authenticate-response/)
 - [api_b2b_impersonation_v1_AuthenticateRequest](https://apis.io/schemas/stytch/stytch-api-b2b-impersonation-v1-authenticaterequest/)
 - [api_b2b_impersonation_v1_AuthenticateResponse](https://apis.io/schemas/stytch/stytch-api-b2b-impersonation-v1-authenticateresponse/)
+- [api_b2b_magic_v1_AuthenticateRequest](https://apis.io/schemas/stytch/stytch-api-b2b-magic-v1-authenticate-request/)
+- [api_b2b_magic_v1_AuthenticateResponse](https://apis.io/schemas/stytch/stytch-api-b2b-magic-v1-authenticate-response/)
 - [api_b2b_magic_v1_AuthenticateRequest](https://apis.io/schemas/stytch/stytch-api-b2b-magic-v1-authenticaterequest/)
 - [api_b2b_magic_v1_AuthenticateRequestLocale](https://apis.io/schemas/stytch/stytch-api-b2b-magic-v1-authenticaterequestlocale/)
 - [api_b2b_magic_v1_AuthenticateResponse](https://apis.io/schemas/stytch/stytch-api-b2b-magic-v1-authenticateresponse/)
+- [api_b2b_magic_v1_b2b_magic_links_discovery_AuthenticateResponse](https://apis.io/schemas/stytch/stytch-api-b2b-magic-v1-b2b-magic-links-discovery-authenticate-response/)
 - [api_b2b_magic_v1_b2b_magic_links_discovery_AuthenticateRequest](https://apis.io/schemas/stytch/stytch-api-b2b-magic-v1-b2b-magic-links-discovery-authenticatereque/)
 - [api_b2b_magic_v1_b2b_magic_links_discovery_AuthenticateResponse](https://apis.io/schemas/stytch/stytch-api-b2b-magic-v1-b2b-magic-links-discovery-authenticaterespo/)
-- [api_b2b_magic_v1_b2b_magic_links_email_discovery_SendRequest](https://apis.io/schemas/stytch/stytch-api-b2b-magic-v1-b2b-magic-links-email-discovery-sendrequest/)
-- [api_b2b_magic_v1_b2b_magic_links_email_discovery_SendResponse](https://apis.io/schemas/stytch/stytch-api-b2b-magic-v1-b2b-magic-links-email-discovery-sendrespons/)
-- [api_b2b_magic_v1_b2b_magic_links_email_InviteRequest](https://apis.io/schemas/stytch/stytch-api-b2b-magic-v1-b2b-magic-links-email-inviterequest/)
-- [api_b2b_magic_v1_b2b_magic_links_email_InviteResponse](https://apis.io/schemas/stytch/stytch-api-b2b-magic-v1-b2b-magic-links-email-inviteresponse/)
-- [api_b2b_magic_v1_b2b_magic_links_email_LoginOrSignupRequest](https://apis.io/schemas/stytch/stytch-api-b2b-magic-v1-b2b-magic-links-email-loginorsignuprequest/)
-- [api_b2b_magic_v1_b2b_magic_links_email_LoginOrSignupResponse](https://apis.io/schemas/stytch/stytch-api-b2b-magic-v1-b2b-magic-links-email-loginorsignupresponse/)
-- [api_b2b_magic_v1_InviteRequestLocale](https://apis.io/schemas/stytch/stytch-api-b2b-magic-v1-inviterequestlocale/)
-- [api_b2b_magic_v1_LoginOrSignupRequestLocale](https://apis.io/schemas/stytch/stytch-api-b2b-magic-v1-loginorsignuprequestlocale/)
-- [api_b2b_magic_v1_SendRequestLocale](https://apis.io/schemas/stytch/stytch-api-b2b-magic-v1-sendrequestlocale/)
-- …and 691 more published on APIs.io
+- …and 811 more published on APIs.io
 
 #### JSON Structure (3)
 
@@ -286,6 +280,37 @@ Postman and Open Collection request collections.
 - [Stytch B2B Authentication Application Fraud API](https://apis.io/collections/stytch/open-stytch-fraud-api/)
 - …and 28 more published on APIs.io
 
+#### Overlays (47)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Stytch Application Api Phrasing Overlay](https://apis.io/overlays/stytch/stytch-application-api-phrasing-overlay/)
+- [Stytch B2B Idp Api Phrasing Overlay](https://apis.io/overlays/stytch/stytch-b2b-idp-api-phrasing-overlay/)
+- [Stytch B2B Impersonation Api Phrasing Overlay](https://apis.io/overlays/stytch/stytch-b2b-impersonation-api-phrasing-overlay/)
+- [Stytch B2B Magic Links Api Phrasing Overlay](https://apis.io/overlays/stytch/stytch-b2b-magic-links-api-phrasing-overlay/)
+- [Stytch B2B Oauth Api Phrasing Overlay](https://apis.io/overlays/stytch/stytch-b2b-oauth-api-phrasing-overlay/)
+- [Stytch B2B Otp Api Phrasing Overlay](https://apis.io/overlays/stytch/stytch-b2b-otp-api-phrasing-overlay/)
+- [Stytch B2B Passwords Api Phrasing Overlay](https://apis.io/overlays/stytch/stytch-b2b-passwords-api-phrasing-overlay/)
+- [Stytch B2B Rbac Api Phrasing Overlay](https://apis.io/overlays/stytch/stytch-b2b-rbac-api-phrasing-overlay/)
+- [Stytch B2B Recovery Codes Api Phrasing Overlay](https://apis.io/overlays/stytch/stytch-b2b-recovery-codes-api-phrasing-overlay/)
+- [Stytch B2B Scim Api Phrasing Overlay](https://apis.io/overlays/stytch/stytch-b2b-scim-api-phrasing-overlay/)
+- [Stytch B2B Totp Api Phrasing Overlay](https://apis.io/overlays/stytch/stytch-b2b-totp-api-phrasing-overlay/)
+- [Stytch Clients Api Phrasing Overlay](https://apis.io/overlays/stytch/stytch-clients-api-phrasing-overlay/)
+- [Stytch Connected Apps Api Phrasing Overlay](https://apis.io/overlays/stytch/stytch-connected-apps-api-phrasing-overlay/)
+- [Stytch Consumer Rbac Api Phrasing Overlay](https://apis.io/overlays/stytch/stytch-consumer-rbac-api-phrasing-overlay/)
+- [Stytch Country Code Allowlist Api Phrasing Overlay](https://apis.io/overlays/stytch/stytch-country-code-allowlist-api-phrasing-overlay/)
+- [Stytch Crypto Wallet Api Phrasing Overlay](https://apis.io/overlays/stytch/stytch-crypto-wallet-api-phrasing-overlay/)
+- [Stytch Debug Api Phrasing Overlay](https://apis.io/overlays/stytch/stytch-debug-api-phrasing-overlay/)
+- [Stytch Discovery Api Phrasing Overlay](https://apis.io/overlays/stytch/stytch-discovery-api-phrasing-overlay/)
+- [Stytch Email Api Phrasing Overlay](https://apis.io/overlays/stytch/stytch-email-api-phrasing-overlay/)
+- [Stytch Email Template Api Phrasing Overlay](https://apis.io/overlays/stytch/stytch-email-template-api-phrasing-overlay/)
+- [Stytch Environment Api Phrasing Overlay](https://apis.io/overlays/stytch/stytch-environment-api-phrasing-overlay/)
+- [Stytch Event Log Streaming Api Phrasing Overlay](https://apis.io/overlays/stytch/stytch-event-log-streaming-api-phrasing-overlay/)
+- [Stytch Fraud Api Phrasing Overlay](https://apis.io/overlays/stytch/stytch-fraud-api-phrasing-overlay/)
+- [Stytch Idp Api Phrasing Overlay](https://apis.io/overlays/stytch/stytch-idp-api-phrasing-overlay/)
+- [Stytch Impersonation Api Phrasing Overlay](https://apis.io/overlays/stytch/stytch-impersonation-api-phrasing-overlay/)
+- …and 22 more published on APIs.io
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -324,28 +349,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://stytch.com)
 - [Documentation](https://stytch.com/docs)
+- [Getting started](https://stytch.com/blog/onboarding-the-next-web3-wave-with-crossmint-stytch/)
 - [API reference](https://stytch.com/docs/api)
 - [Pricing](https://stytch.com/pricing)
+- [Changelog](https://stytch.com/docs/resources/changelog)
 - [Blog](https://stytch.com/blog)
-- [Terms of service](https://stytch.com/terms)
-- [Privacy policy](https://stytch.com/privacy)
+- [Terms of service](https://stytch.com/legal/terms-of-service)
+- [Privacy policy](https://stytch.com/legal/privacy-policy)
 - [GitHub](https://github.com/stytchauth)
 - [Status](https://status.stytch.com)
 
 ## API Evangelist rating
 
-**Kin Score 60.4** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 60.3** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 70.0 |
-| Contract quality | 62.6 |
+| Discoverability | 76.7 |
+| Contract quality | 64.1 |
 | Contract governance | 27.3 |
-| Operational transparency | 26.3 |
+| Operational transparency | 31.0 |
 | Developer ergonomics | 69.0 |
-| Access clarity | 55.3 |
+| Access clarity | 51.1 |
 
-**Agent readiness 31.0** — agent-ready
+**Agent readiness 28.0** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -358,7 +385,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | unknown |
+| Event Surface Described | documented (partial credit) |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -370,8 +397,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/stytch/](https://apis.io/providers/stytch/).
 
