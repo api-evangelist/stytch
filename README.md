@@ -155,6 +155,12 @@ Multi-step workflows that chain operations into a business task.
 - [Stytch User Create, Search, and Delete](https://apis.io/arazzos/stytch/stytch-user-create-search-delete-workflow/)
 - [Stytch WhatsApp One-Time Passcode Login](https://apis.io/arazzos/stytch/stytch-whatsapp-otp-login-workflow/)
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Stytch Webhooks](https://apis.io/asyncapis/stytch/stytch-webhooks/)
+
 #### MCP servers (1)
 
 Model Context Protocol servers that expose the API to agents.
@@ -167,7 +173,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Stytch Agentic Access](https://apis.io/agentic-access/stytch/stytch-agentic-access/)
 
-#### JSON Schema (836)
+#### JSON Schema (953)
 
 The data models the API reads and writes.
 
@@ -196,7 +202,7 @@ The data models the API reads and writes.
 - [api_b2b_magic_v1_b2b_magic_links_discovery_AuthenticateResponse](https://apis.io/schemas/stytch/stytch-api-b2b-magic-v1-b2b-magic-links-discovery-authenticate-response/)
 - [api_b2b_magic_v1_b2b_magic_links_discovery_AuthenticateRequest](https://apis.io/schemas/stytch/stytch-api-b2b-magic-v1-b2b-magic-links-discovery-authenticatereque/)
 - [api_b2b_magic_v1_b2b_magic_links_discovery_AuthenticateResponse](https://apis.io/schemas/stytch/stytch-api-b2b-magic-v1-b2b-magic-links-discovery-authenticaterespo/)
-- …and 811 more published on APIs.io
+- …and 928 more published on APIs.io
 
 #### JSON Structure (3)
 
